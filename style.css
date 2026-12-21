@@ -1,0 +1,278 @@
+*{
+    box-sizing:border-box;
+}
+/*body bacjgroundcolortext color(*/
+body {
+    background-color: #f0f4f8;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+h1,h2,h3{
+    color:#1d3557;
+}
+/* Make the main heading larger */
+h1 {
+    font-size: 36px;
+}
+
+/* Style section headings */
+h2 {
+    font-size: 26px;
+}
+
+/* Style smaller headings */
+h3 {
+    font-size: 20px;
+}
+
+header{
+    background-color:brown;
+    color:black;
+    text-align: center;
+    padding: 30px 20px;
+    font-size:x-large;
+
+}header h1 {
+color: white;
+}
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+}
+nav {
+display: flex;
+justify-content:center;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+gap: 12px;
+margin-top: 12px;
+}
+nav a{
+    text-decoration: none;
+}
+form label {
+display: block;
+margin-top: 12px;
+}
+.cards { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 16px; 
+} 
+
+/* ==========================================
+   PART 4: BOX MODEL - SECTION CARDS
+   ========================================== */
+
+/* Styling all four sections as cards */
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+/* ==========================================
+   PART 5: PROFILE PHOTO STYLING
+   ========================================== */
+
+/* Style the profile photo */
+.profile-photo {
+    width: 150px;             /* Set photo width */
+    height: 150px;            /* Set photo height */
+    border-radius: 50%;       /* Make the photo circular */
+    object-fit: cover;        /* Prevent image distortion */
+    border: 3px solid #1d3557; /* Add a border */
+    display: block;           /* Allow margin auto to center it */
+    margin: 15px auto;        /* Center the photo */
+}
+/* ==========================================
+   PART 6: FLEXBOX - HOBBIES AND GOALS
+   ========================================== */
+
+/* Arrange Hobbies and Goals using Flexbox */
+.interest-container {
+    display: flex;          /* Enable Flexbox */
+    flex-wrap: wrap;        /* Allow boxes to move to next line */
+    gap: 20px;              /* Space between boxes */
+}
+
+/* Style each individual box */
+.interest-box {
+    flex: 1;                /* Give both boxes equal space */
+    min-width: 220px;       /* Prevent boxes from becoming too narrow */
+    background-color: #f1f5f9;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}/* ==========================================
+   PART 7: EDUCATION TABLE STYLING
+   ========================================== */
+
+/* Style the entire education table */
+.education-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+/* Style table headings and data cells */
+.education-table th,
+.education-table td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Style the table heading row */
+.education-table th {
+    background-color: #1d3557;
+    color: white;
+}
+
+/* Add a light background to alternate rows */
+.education-table tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+/* Highlight a row when the mouse moves over it */
+.education-table tbody tr:hover {
+    background-color: #dbeafe;
+}/* ==========================================
+   PART 8: CONTACT FORM STYLING
+   ========================================== */
+
+/* Style text inputs, dropdown and message box */
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+/* Add effect when user clicks an input field */
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #1d3557;
+    box-shadow: 0 0 5px rgba(29, 53, 87, 0.4);
+}
+
+/* Style the radio buttons and checkboxes */
+form input[type="radio"],
+form input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* Style fieldset sections */
+form fieldset {
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Style fieldset headings */
+form legend {
+    font-weight: bold;
+    padding: 0 6px;
+}
+
+/* Style the Send button */
+form button {
+    background-color: #1d3557;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Change button colour when mouse moves over it */
+form button:hover {
+    background-color: #457b9d;
+}
+/* ==========================================
+   PART 9: RESPONSIVE DESIGN
+   ========================================== */
+
+/* Adjust website layout for mobile screens */
+@media screen and (max-width: 600px) {
+
+    /* Reduce main content spacing */
+    main {
+        padding: 15px;
+    }
+
+    /* Reduce header padding */
+    header {
+        padding: 20px 10px;
+    }
+
+    /* Arrange navigation links neatly */
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    /* Stack Hobbies and Goals vertically */
+    .interest-container {
+        flex-direction: column;
+    }
+
+    /* Reduce card padding */
+    .card {
+        padding: 15px;
+    }
+
+    /* Allow table to scroll horizontally if needed */
+    .education-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+/* Navigation link styling */
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+/* Navigation hover effect */
+nav a:hover {
+    background-color: #457b9d;
+}
+/* Footer styling */
+footer {
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+/* Footer link styling */
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Footer link hover effect */
+footer a:hover {
+    text-decoration: underline;
+}

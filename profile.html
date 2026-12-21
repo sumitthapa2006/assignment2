@@ -1,0 +1,201 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Student Profile - Sumit Thapa</title>
+</head><body><header>
+    <h1>Sumit Thapa</h1>
+    <p>Computer Engineering Student | Aspiring Engineer</p>
+        <!-- Navigation menu -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- About Section -->
+    <section id="about" class="card">
+        <h2>About Me</h2>
+
+        <img src="20231204_142122.jpg"alt="Profile photo of Sumit" class="profile-photo">
+
+        <p>
+            Hello! My name is Sumit Thapa. I am a Computer Engineering
+            student at Advanced College of Engineering and Management.
+            I am passionate about technology, programming, and learning
+            new things. My goal is to become a skilled engineer and
+            contribute to the field of technology.
+        </p>
+
+        <p>
+            I enjoy exploring new ideas, improving my skills, and
+            working on creative projects.
+        </p>
+
+        <p>
+            Visit my favourite learning website:
+            <a href="https://www.w3schools.com/" target="_blank" rel="noopener">
+                W3Schools
+            </a>
+        </p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="card">
+        <h2>My Education</h2>
+
+        <table class="education-table">
+            <thead>
+                <tr>
+                    <th>Level</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Bachelor's</td>
+                    <td>Advanced College of Engineering and Management</td>
+                    <td>2024-Ongoing</td>
+                </tr>
+
+                <tr>
+                    <td>+2</td>
+                    <td>Omega</td>
+                    <td>2024</td>
+                </tr>
+
+                <tr>
+                    <td>SEE</td>
+                    <td>A.E.S</td>
+                    <td>2022</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="card">
+        <h2>My Interests and Hobbies</h2>
+<!-- Container for Hobbies and Goals -->
+<div class="interest-container">
+
+    <!-- Hobbies box -->
+    <div class="interest-box">
+        <h3>My Hobbies</h3>
+
+        <ul>
+            <li>Singing</li>
+            <li>Coding</li>
+            <li>Listening to Music</li>
+            <li>Exploring New Technologies</li>
+        </ul>
+    </div>
+
+    <!-- Goals box -->
+    <div class="interest-box">
+        <h3>My Goals for This Semester</h3>
+
+        <ol>
+            <li>Improve my programming skills.</li>
+            <li>Learn web development and database management.</li>
+            <li>Complete my academic projects successfully.</li>
+        </ol>
+    </div>
+
+</div>
+       
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="card">
+        <h2>Contact Me</h2>
+
+        <form method="post">
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"
+                   pattern="[0-9]{10}"
+                   maxlength="10"
+                   minlength="10"
+                   required>
+            <br><br>
+
+            <fieldset>
+                <legend>Gender</legend>
+
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </fieldset>
+
+            <br>
+
+            <label for="program">Select Your Program:</label>
+
+            <select id="program" name="program" required>
+                <option value="">-- Select --</option>
+                <option value="Computer Engineering">Computer Engineering</option>
+                <option value="Civil Engineering">Civil Engineering</option>
+                <option value="Electrical Engineering">Electrical Engineering</option>
+            </select>
+
+            <br><br>
+
+            <fieldset>
+                <legend>Your Interests</legend>
+
+                <input type="checkbox" id="coding" name="interests" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="singing" name="interests" value="Singing">
+                <label for="singing">Singing</label>
+
+                <input type="checkbox" id="sports" name="interests" value="Sports">
+                <label for="sports">Sports</label>
+            </fieldset>
+
+            <br>
+
+            <label for="message">Your Message:</label>
+            <br>
+
+            <textarea id="message" name="message" rows="5" cols="30"></textarea>
+
+            <br><br>
+
+            <button type="submit">Send</button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Sumit Thapa. All Rights Reserved.</p>
+
+    <a href="#top">Back to Top</a>
+</footer>
+
+</body>
+</html>
